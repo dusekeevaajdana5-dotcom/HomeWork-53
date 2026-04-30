@@ -10,8 +10,8 @@ interface TaskType {
 
 const App = () => {
     const [tasks, setTasks] = useState<TaskType[]>([
-        { id: 1, text: 'buy milk' },
-        { id: 2, text: 'do homework' }
+        { id: 1, text: 'Buy milk' },
+        { id: 2, text: 'Do homework' }
     ]);
 
     const [inputValue, setInputValue] = useState('');
@@ -39,7 +39,7 @@ const App = () => {
     return (
         <>
             <AddTaskForm
-                name="To-do list"
+                name="Todo-list"
                 value={inputValue}
                 onChange={handleChange}
                 onAddTask={addTask}

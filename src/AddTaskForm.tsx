@@ -1,4 +1,4 @@
-import React, { type ChangeEventHandler, type MouseEventHandler } from 'react';
+import React, { type ChangeEventHandler } from 'react';
 
 interface Props {
     value: string;
