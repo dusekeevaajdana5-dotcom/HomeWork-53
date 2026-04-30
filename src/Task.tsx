@@ -2,15 +2,15 @@ import React from 'react';
 
 interface Props {
     text: string;
-    deleteText: () => void;
+    onDelete: () => void;
 }
 
-const Task = ({ text, deleteText }: Props) => {
+const Task = ({ text, onDelete }: Props) => {
     return (
         <ul className="to-do-list">
             <li className="to-item">
                 {text}
-                <button onClick={deleteText}>Delete</button>
+                <button onClick={onDelete}>Delete</button>
             </li>
         </ul>
     );
